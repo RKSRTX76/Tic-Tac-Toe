@@ -1,0 +1,13 @@
+.grid{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    gap: "1rem";
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.turn-highlight{
+    color : white
+}
